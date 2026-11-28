@@ -1,0 +1,39 @@
+body {
+    background-color: #F8D0B4;
+}
+
+.navbar {
+    margin: 18px auto;
+    display: flex;
+    background-color: #F5B98F;
+    border-radius: 50px;
+    justify-content: center;
+    width: 820px;
+    align-items: center;
+}
+
+.navbar a {
+    text-decoration: none;
+    margin: 18px;
+}
+
+.my-btn {
+    padding: 14px 28px;
+    background-color: #f7a66c;
+    border-radius: 25px;
+    border: 0px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.my-btn:hover {
+    background-color: #fc8733;
+    color: #ffebeb;
+}
+
+.active {
+    background-color: #fc8733;
+    color: white;
+    cursor: default;
+}
