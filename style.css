@@ -1,5 +1,14 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: #f8d0b4;
+  font-family: "Inclusive Sans";
 }
 
 .navbar {
@@ -29,11 +38,29 @@ body {
 
 .my-btn:hover {
   background-color: #fc8733;
-  color: #ffebeb;
+  color: #ffffff;
 }
 
 .active {
   background-color: #fc8733;
   color: white;
   cursor: default;
+}
+
+.personal-home {
+  margin: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 180px;
+  flex-wrap: wrap;
+}
+
+.personal-home-left {
+  text-align: center;
+}
+
+.personal-home-right img {
+  border-radius: 50%;
+  width: 260px;
 }
