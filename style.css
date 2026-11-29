@@ -9,6 +9,7 @@ html {
 body {
   background-color: #f8d0b4;
   font-family: "Inclusive Sans";
+  color: #cb5a09;
 }
 
 .navbar {
@@ -34,11 +35,12 @@ body {
   font-size: 18px;
   cursor: pointer;
   transition: 0.2s;
+  color: #c45d14;
 }
 
 .my-btn:hover {
   background-color: #fc8733;
-  color: #ffffff;
+  color: #fefefe;
 }
 
 .active {
@@ -63,4 +65,36 @@ body {
 .personal-home-right img {
   border-radius: 50%;
   width: 260px;
+}
+
+.about-me {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.about-me-text p {
+  width: 700px;
+}
+
+.about-me-img {
+  display: flex;
+}
+
+.about-me-img img {
+  margin: 16px;
+  width: 260px;
+}
+
+.about-me-img a {
+  text-decoration: none;
+  color: black;
+}
+
+.about-me-img p {
+  margin: 0;
 }
