@@ -12,6 +12,10 @@ body {
   color: #cb5a09;
 }
 
+h4 {
+  color: #c45d14;
+}
+
 .navbar {
   margin: 18px auto;
   display: flex;
@@ -74,7 +78,7 @@ body {
   align-items: center;
   text-align: center;
   max-width: 1200px;
-  margin: auto;
+  margin: 24px auto;
 }
 
 .about-me-text p {
@@ -90,11 +94,66 @@ body {
   width: 260px;
 }
 
+.about-me-img i {
+  margin: 14px;
+}
+
 .about-me-img a {
   text-decoration: none;
   color: black;
 }
 
 .about-me-img p {
+  margin: 0;
+  color: #c45d14;
+  width: 100%;
+  max-width: 350px;
+}
+
+.my-skill {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 24px;
+}
+
+.my-skill-header {
+  margin: 24px 58px;
+  max-width: 600px;
+}
+
+.my-skill-list {
+  margin: 24px 58px;
+  max-width: 600px;
+}
+
+.my-skill-list h3 {
+  border-bottom: 1px solid;
+  margin: 8px;
+}
+
+.my-projects {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.my-projects-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  width: 100%;
+  max-width: 900px;
+  justify-content: center;
+  align-items: center;
+}
+
+.my-projects-box {
+  flex-direction: column;
+}
+
+.my-projects-box img {
   margin: 0;
 }
