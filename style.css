@@ -125,6 +125,7 @@ h4 {
 .my-skill {
   display: flex;
   justify-content: center;
+  flex-direction: column;
   align-items: center;
   text-align: center;
   margin: 24px 1rem;
@@ -137,9 +138,30 @@ h4 {
 }
 
 .my-skill-list {
-  margin: 24px 58px;
-  max-width: 600px;
+ font-size: 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 1rem;
+}
+
+my-skill-list {
   font-size: 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 1rem;
+}
+
+.my-skill-list ul {
+  box-shadow: 2px 2px 0 #c45d14;
+  background-color: #f5b98f;
 }
 
 .skill-center-header {
@@ -281,6 +303,7 @@ h4 {
   .my-skill-list {
     text-align: left;
     padding-left: 1.5rem;
+    flex-direction: column;
   }
   .personal-home-right {
     order: -1;
