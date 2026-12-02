@@ -10,6 +10,7 @@ body {
   background-color: #f8d0b4;
   font-family: "Inclusive Sans";
   color: #cb5a09;
+  margin: 0;
 }
 
 h4 {
@@ -206,10 +207,9 @@ h4 {
   align-items: center;
   border: 1px solid;
   border-radius: 50px;
-  width: 100%;
+  width: calc(100% - 2rem);
   margin: 12px;
-  max-width: 1200px;
-  padding: 12px 48px;
+  padding: 12px 24px;
   background-color: #f5b98f;
 }
 
@@ -221,6 +221,56 @@ h4 {
 
 .contact-section-list-items i {
   margin-right: 14px;
+}
+
+.footer {
+  margin-top: 48px;
+  background-color: #f5b98f;
+  padding: 32px 1rem 20px;
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  gap: 8px;
+}
+
+.footer-content p {
+  font-weight: 700;
+  font-size: 1.1rem;  
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.footer-links a {
+  color: #c45d14;
+  background-color: #f8d0b4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  text-decoration: none;
+  border-radius: 50%;
+  font-size: 24px;
+  transition: .2s;
+}
+
+.footer-links a:hover {
+  background-color: #fc8733;
+  color: #fefefe;
+}
+
+.footer-top {
+  color: #c45d14;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 @media (max-width: 600px) {
