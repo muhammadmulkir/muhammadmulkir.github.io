@@ -22,8 +22,10 @@ h4 {
   background-color: #f5b98f;
   border-radius: 50px;
   justify-content: center;
-  width: 820px;
+  width: calc(100% - 2rem);
+  max-width: 820px;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 .navbar a {
@@ -54,11 +56,11 @@ h4 {
 }
 
 .personal-home {
-  margin: 38px;
+  margin: 2rem 1rem;
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 180px;
+  gap: clamp(24px, 6vw, 180px);
   flex-wrap: wrap;
 }
 
@@ -68,7 +70,9 @@ h4 {
 
 .personal-home-right img {
   border-radius: 50%;
-  width: 260px;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
 }
 
 .about-me {
@@ -82,7 +86,9 @@ h4 {
 }
 
 .about-me-text p {
-  width: 700px;
+  width: 100%;
+  max-width: 700px;
+  padding: 0 1rem;
 }
 
 .about-me-img {
@@ -94,7 +100,9 @@ h4 {
 
 .about-me-img img {
   margin: 16px;
-  width: 260px;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
 }
 
 .about-me-img i {
@@ -118,7 +126,8 @@ h4 {
   justify-content: center;
   align-items: center;
   text-align: center;
-  margin: 24px;
+  margin: 24px 1rem;
+  flex-wrap: wrap;
 }
 
 .my-skill-header {
@@ -129,11 +138,34 @@ h4 {
 .my-skill-list {
   margin: 24px 58px;
   max-width: 600px;
+  font-size: 18px;
 }
 
-.my-skill-list h3 {
+.skill-center-header {
+  text-align: center;
   border-bottom: 1px solid;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.my-skill-list i {
+  padding-right: 10px;
+}
+
+.my-skill-list li {
+  list-style: none;
+  padding: 4px;
+  text-align: left;
+  align-items: center;
+}
+
+.my-skill-list ul {
+  border: 1px solid;
   margin: 8px;
+  padding: 18px;
+  box-shadow: 2px 2px solid;
+  background-color: #f5b98f;
+  padding: 0.5rem;
 }
 
 .my-projects {
@@ -144,11 +176,11 @@ h4 {
 }
 
 .my-projects-list {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   gap: 24px;
   width: 100%;
-  max-width: 900px;
+  max-width: 1200px;
   justify-content: center;
   align-items: center;
 }
@@ -173,6 +205,38 @@ h4 {
   flex-direction: row;
   align-items: center;
   border: 1px solid;
+  border-radius: 50px;
   width: 100%;
+  margin: 12px;
   max-width: 1200px;
+  padding: 12px 48px;
+  background-color: #f5b98f;
+}
+
+.contact-section-list-items:hover {
+  cursor: pointer;
+  background-color: #f8d0b4;
+  color: #fc8733;
+}
+
+.contact-section-list-items i {
+  margin-right: 14px;
+}
+
+@media (max-width: 600px) {
+  .my-btn {
+    padding: 10px 18px;
+    font-size: 16px;
+  }
+  .my-skill-list {
+    text-align: left;
+    padding-left: 1.5rem;
+  }
+  .personal-home-right {
+    order: -1;
+  }
+  .my-projects-box p {
+    text-align: center;
+    max-width: 260px;
+  }
 }
