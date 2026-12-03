@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <title>Muhammad Mulki Rasyad's Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&amp;display=swap"
@@ -24,19 +24,19 @@
   <body>
     <header>
       <div class="navbar">
-        <a href="#">
+        <a href="#home">
           <button class="my-btn">Home</button>
         </a>
-        <a href="#">
+        <a href="#about-me">
           <button class="my-btn">About</button>
         </a>
-        <a href="#">
+        <a href="#skills">
           <button class="my-btn">Skills</button>
         </a>
-        <a href="#">
+        <a href="#projects">
           <button class="my-btn">Projects</button>
         </a>
-        <a href="#">
+        <a href="#contact-me">
           <button class="my-btn">Contact Me</button>
         </a>
       </div>
@@ -47,15 +47,15 @@
           <h3>Muhammad Mulki Rasyad Iaquinta</h3>
           <h1>Game Developer | Front-End</h1>
           <div class="personal-home-left-btn">
-            <button class="my-btn">Download CV</button>
-            <button class="my-btn">Learn More</button>
+            <a href="media/Resume.pdf"><button class="my-btn">Download CV</button></a>
+            <a href="#about-me"><button class="my-btn">Learn More</button></a>
           </div>
         </div>
         <div class="personal-home-right">
           <img src="media/mulki.jpeg" alt="" />
         </div>
       </div>
-      <div class="about-me">
+      <div id="about-me" class="about-me">
         <div class="about-me-text">
             <h1>Hi, im Muhammad Mulki Rasyad Iaquinta</h1>
             <h3>I'm a Front-end developer and Game Developer</h3>
@@ -84,7 +84,7 @@
             </div>
         </div>
       </div>
-      <div class="my-skill">
+      <div id="skills" class="my-skill">
         <div class="my-skill-header">
           <h1>My Skills</h1>
         </div>
@@ -94,6 +94,7 @@
             <li><i class="devicon-html5-plain"></i>HTML</li>
             <li><i class="devicon-css-plain"></i>CSS</li>
             <li><i class="devicon-javascript-plain"></i>JavaScript</li>
+            <li><i class="devicon-figma-plain"></i>UI Designer</li>
           </ul>
           <ul>
             <li class="skill-center-header">Game Development</li>
@@ -106,7 +107,7 @@
           </ul>
         </div>
       </div>
-      <div class="my-projects">
+      <div id="projects" class="my-projects">
         <div class="my-projects-header">
            <h1>Projects Showcase</h1>
         </div>
@@ -146,8 +147,9 @@
         </div>
       </div>
     </article>
-    <footer class="footer">
+    <footer id="contact-me" class="footer">
       <div class="footer-text">
+        <h1>Get in touch with me!</h1>
         <p>Muhammad Mulki Rasyad Iaquinta</p>
         <p>Game Developer | Front-end Developer</p>
       </div>
